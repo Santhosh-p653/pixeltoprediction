@@ -1,0 +1,6 @@
+streamlit>=1.40.0
+opencv-python-headless>=4.10.0.84
+numpy>=2.1.0
+Pillow>=11.0.0
+httpx[http2]>=0.28.0
+requests>=2.32.3
